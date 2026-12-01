@@ -1,0 +1,14 @@
+1. Players must take turns placing their symbols on the board
+
+2. A player wins if they have three of their symbols in a row, column, or diagonal
+
+3. The game ends in a draw if all spaces on the board are filled and no player has won
+
+4. Players cannot place their symbol in a space that is already occupied
+
+5. A game must update after a turn
+
+
+
+
+
