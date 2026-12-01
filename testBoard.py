@@ -1,3 +1,9 @@
+import unittest
+
+from player import Player   
+from board import Board
+from game import Game
+
 class test_board (unittest.TestCase):
 
     def test_board_update(self): #5
