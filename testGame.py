@@ -70,16 +70,3 @@ class test_game (unittest.TestCase):
         game.make_move(0, 0)  # X
         with self.assertRaises(ValueError):
             game.make_move(0, 0)  # O tries to move in the same spot
-
-def create_suite():
-    loader = unittest.TestLoader()
-    suite = unittest.TestSuite()
-
-    suite.addTests(loader.loadTestsFromTestCase(test_game))
-    suite.addTests(loader.loadTestsFromTestCase(test_board))
-
-    return suite
-
-if __name__ == "__main__":
-    runner = unittest.TextTestRunner()
-    runner.run(create_suite())
