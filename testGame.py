@@ -70,3 +70,6 @@ class test_game (unittest.TestCase):
         game.make_move(0, 0)  # X
         with self.assertRaises(ValueError):
             game.make_move(0, 0)  # O tries to move in the same spot
+
+if __name__ == "__main__":
+    unittest.main()
