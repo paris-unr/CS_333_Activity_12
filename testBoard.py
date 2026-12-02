@@ -11,3 +11,5 @@ class test_board (unittest.TestCase):
             board.update(0, 0, "X")
             self.assertEqual(board.grid[0][0], "X")
 
+if __name__ == "__main__":
+    unittest.main()
